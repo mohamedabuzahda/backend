@@ -5,7 +5,7 @@ const adminRouter = require("./routes/admin");
 const authRouter = require("./routes/auth");
 const productRouter = require("./routes/product");
 const userRouter = require("./routes/user");
-require('dotenv').config();
+require("dotenv").config();
 
 // INIT
 const PORT = 5000;

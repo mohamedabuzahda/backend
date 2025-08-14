@@ -19,6 +19,10 @@ const orderSchema = mongoose.Schema({
     type: String,
     required: true,
   },
+  phone: {
+    type: String,
+    required: true,
+  },
   userId: {
     required: true,
     type: String,
